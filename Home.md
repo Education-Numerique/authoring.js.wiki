@@ -1,12 +1,23 @@
 # Internationalization : I18N
 
-There is a "modest" beginning of implementation of I18N in the sources of authoring.js.
-However, at the present stage - we are still running on the V0 prototype - lots of french messages are hard coded.
+There is a modest beginning of implementation of I18N in the sources of `authoring.js`.
+However, at the present stage - we are still running on the V0 prototype - lots of french messages are still hard coded.
 
 As for the rest of authoring.js, the strategies for internationalization are quite different in the two main sections of authoring.js:
-* the authoring environment 
-* the activity player ()
+* the activity player (authoring.js / src / activity)
+* the authoring environment (the rest of the code)
 
+## Usage
+Syntax for localization: `title="{{localize nav.register.tip}}"`
+
+The translation of the 'nav.register.tip' string in the file `authoring.js/src/app/common/i18n.js`.
+ 
+## Implementation
+
+The localize est implémentée dans 
+
+authoring.js/src/app/common/helpers/handlebars-addons.js:
+   19:   Ember.Handlebars.registerHelper('localize', function(key, options) {
 /Users/JB/Desktop/authoring.js/src/app/common/i18n.js:
     9:     fr: 
 
