@@ -1,9 +1,9 @@
 # Internationalization : I18N
 
 There is a modest beginning of implementation of I18N in the sources of `authoring.js`.
-However, at the present stage - we are still running on the V0 prototype - lots of french messages are still hard coded.
+However, at the present stage, as we are still running on the V0 prototype, lots of french messages are still hard coded.
 
-As for the rest of authoring.js, the strategies for internationalization are quite different in the two main sections of authoring.js:
+The strategies for internationalization are quite different in the two main sections of authoring.js:
 * the activity player (authoring.js / src / activity)
 * the authoring environment (the rest of the code)
 
