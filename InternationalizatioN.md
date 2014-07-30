@@ -8,7 +8,7 @@ The strategies for internationalization are quite different in the two main sect
 * the authoring environment.
 
 ## Usage
-Syntax for localization using handlebars/ember
+Syntax for localization using handlebars/ember:
     title="{{localize nav.register.tip}}"
 
 The translation of the 'nav.register.tip' string sits in the dictionary file **authoring.js/src/app/common/i18n.js** under line
