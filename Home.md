@@ -1,28 +1,6 @@
-# Internationalization : I18N
+# Welcome to authoring.js
 
-There is a modest beginning of implementation of I18N in the sources of `authoring.js`.
-However, at the present stage - while we are still running on the V0 - lots of french messages are still hard coded.
+**authoring.js** is a **rich javascript client** of the **E&N web application**. 
+The **web service** on which **authoring.js** relies upon is a Mongo database served through a Python interface. It's code can be found in the API repository.  
 
-The strategies for internationalization are quite different in the two main sections of authoring.js:
-* the activity player (authoring.js / src / activity)
-* the authoring environment (the rest of the code)
-
-## Usage
-Syntax for localization: `title="{{localize nav.register.tip}}"`
-
-The translation of the 'nav.register.tip' string in the file: `authoring.js/src/app/common/i18n.js`.
- 
-## Implementation
-
-authoring.js/src/app/common/helpers/handlebars-addons.js:
-   19:   Ember.Handlebars.registerHelper('localize', function(key, options) {
-authoring.js/src/app/common/i18n.js:
-    9:     fr: 
-authoring.js/src/app/common/helpers/ember-addons.js:
-  264:                 lang: 'fr',
-authoring.js/src/app/common/helpers/handlebars-addons.js:
-   16:   I18n.defaultLocale = 'fr';
-   17:   I18n.locale = 'fr';
-  104:   moment.lang('fr', {
-authoring.js/src/app/common/root/application.js:
-   18:     fr: I18n.translations.fr.redactor
+This wiki holds various random comments and thoughts written along the development process of the E&N web application.
