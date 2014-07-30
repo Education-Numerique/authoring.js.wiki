@@ -18,7 +18,6 @@ The translations for the rich text editor (Redactor) are in **authoring.js/src/a
     18:     fr: I18n.translations.fr.redactor
 
 ## Declarations
-the declarations 
 
 **authoring.js/src/app/common/helpers/handlebars-addons.js**
 * 19:   Ember.Handlebars.registerHelper('localize', function(key, options) {
