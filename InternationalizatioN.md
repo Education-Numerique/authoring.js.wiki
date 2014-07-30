@@ -3,9 +3,9 @@
 There is a modest beginning of implementation of I18N in **authoring.js**.
 However, at the present stage - as are still running on the V0 - lots of french messages are still hard coded.
 
-In authoring.js, the strategies for internationalization are quite different in the two main sections:
-* the activity player (authoring.js / src / activity)
-* the authoring environment (the rest of the code)
+The strategies for internationalization are quite different in the two main sections of authoring.js:
+* the activity player,
+* the authoring environment.
 
 ## Usage
 Syntax for localization: `title="{{localize nav.register.tip}}"`
