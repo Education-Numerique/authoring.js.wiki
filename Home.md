@@ -2,9 +2,9 @@
 
 **authoring.js** is a **rich javascript client** of the **E&N web application**. 
 
-The **web service** on which **authoring.js** relies upon is made up of a NoSQL **Mongo database** served through a **Python interface**. It's code can be found in the API repository.
+The **web service** on which `authoring.js` relies upon is made up of a NoSQL **Mongo database** served through a **Python interface**. It's code can be found in the API repository.
 
-authoring.js is sometimes called LEA (L'Environnement Auteur). It cares for two quite distinct services:
+`authoring.js` is sometimes called LEA (L'Environnement Auteur). It cares for two quite distinct services:
 * the authoring environment itself,
 * the activity player.  
 
