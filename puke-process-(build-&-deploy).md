@@ -5,6 +5,7 @@ Thanks Emmanuel, thanks Olivier.
 The project specific build & deploy parameters sit in two files at root :
 * pukefile.json (common project specific build & deploy instructions) 
 * config.yaml (user specific environment parameters)
+
 Two more files play a role but there is no need to understand their roles in a first approach :
 * .pukeignore (quite self explanatory)
 * pukefile.py (for the ones desiring to get a rather deep understanding of puke's internals)
