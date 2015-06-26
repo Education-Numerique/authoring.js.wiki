@@ -410,3 +410,7 @@ _It is quite important to understand how and where the following tasks operate. 
       + /tmp/tmp-lxxl/lxxl.js/0.3/tmp/miniboot.js
        61 files updated
     [Finished]
+
+\>** "Build success"** (audio, if MacOS)
+
+If build fails, check the errors, be sure that the directories are writable and go back to work on your code. Building from GitHub sources should not fail. We try to push only good builds .... 
