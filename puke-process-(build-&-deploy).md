@@ -16,7 +16,7 @@ After some editing (Sublime text ?), in a terminal window opened in the source d
 
 and puke spits out the following before it hopefully shouts its final verdict "build success" (on Mac) :
 
-It is quite important to understand how the following tasks are generated with the parameters and configuration found in **pukefile.json** and **config.yaml**.
+_It is quite important to understand how the following tasks are generated with the parameters and configuration found in **pukefile.json** and **config.yaml**._
 
     /usr/local/Cellar/python/2.7.3/Frameworks/Python.framework/Versions/2.7/lib/python2.7/site-packages/scss/__init__.py:86: RuntimeWarning: Scanning acceleration disabled (_speedups not found)!
       RuntimeWarning
