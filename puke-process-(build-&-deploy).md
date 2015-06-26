@@ -16,7 +16,7 @@ After some editing (Sublime text ?), in a terminal window opened in the source d
 
 and puke spits out the following before it hopefully shouts its final verdict "build success" (on Mac) :
 
-_It is quite important to understand how the following tasks are generated with the parameters and configuration found in **pukefile.json** and **config.yaml**._
+_It is quite important to understand how and where the following tasks operate. It starts in the first lines of **pukefile.json**, where one finds the definition of the default task (the above call) made of two distinct sub-tasks : build (Building the taupe!) and deploy (Deploy package). Then one will read carefully the list of build instructions in **pukefile.json** and follow the resulting bla-bla in what puke produces, remembering that some configuration &&|| user specific values are defined in **config.yaml** _
 
     /usr/local/Cellar/python/2.7.3/Frameworks/Python.framework/Versions/2.7/lib/python2.7/site-packages/scss/__init__.py:86: RuntimeWarning: Scanning acceleration disabled (_speedups not found)!
       RuntimeWarning
