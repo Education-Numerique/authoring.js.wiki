@@ -3,12 +3,12 @@ The puke project sits at : [https://github.com/webitup/puke](github.com/webitup/
 Thanks Emmanuel, thanks Olivier.
 
 The project specific build & deploy parameters sit in two files at root :
-* pukefile.json (common project specific build & deploy instructions) 
-* config.yaml (user specific environment parameters)
+* **pukefile.json** (common project specific build & deploy instructions) 
+* **config.yaml** (user specific environment parameters)
 
 Two more files play a role but there is no need to consider them in a first approach :
-* .pukeignore (quite self explanatory)
-* pukefile.py (for the ones desiring to get a rather deep understanding of puke's internals)
+* **.pukeignore** (quite self explanatory)
+* **pukefile.py** (for the ones desiring to get a rather deep understanding of puke's internals)
 
 After some editing (Sublime text ?), in a terminal window opened in the source directory (eg : lxxl-deploy/authoring.js), it may be time for a local build :
    
