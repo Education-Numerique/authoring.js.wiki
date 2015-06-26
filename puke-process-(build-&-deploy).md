@@ -1,5 +1,6 @@
-We build authoring.js with **puke** (thanks Emmanuel, thanks Olivier)
-the general words about puke can be found at [https://github.com/webitup/puke](github.com/webitup/puke)
+We build **authoring.js** with **puke** 
+The puke project sits at : [https://github.com/webitup/puke](github.com/webitup/puke). 
+Thanks Emmanuel, thanks Olivier.
 
 The project specific build & deploy parameters sit in two files at root :
 * pukefile.json (common project specific build & deploy instructions) 
@@ -8,11 +9,13 @@ Two more files play a role but there is no need to understand their roles in a f
 * .pukeignore (quite self explanatory)
 * pukefile.py (for the ones desiring to get a rather deep understanding of puke's internals)
 
-After some editing (Sublime text ?), in a terminal window opened in the source directory (eg : lxxl-deploy/authoring.js), it may be time for a local build :    
+After some editing (Sublime text ?), in a terminal window opened in the source directory (eg : lxxl-deploy/authoring.js), it may be time for a local build :
+   
     > /usr/local/share/python/puke default
+
 and puke spits out the following before it hopefully shouts its final verdict "build success" (on Mac) :
 
-It is quite important to understand how the following tasks are generated with the parameters and configuration found in pukefile.json and config.yaml
+It is quite important to understand how the following tasks are generated with the parameters and configuration found in **pukefile.json** and **config.yaml**.
 
     /usr/local/Cellar/python/2.7.3/Frameworks/Python.framework/Versions/2.7/lib/python2.7/site-packages/scss/__init__.py:86: RuntimeWarning: Scanning acceleration disabled (_speedups not found)!
       RuntimeWarning
