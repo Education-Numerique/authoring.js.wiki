@@ -1,8 +1,8 @@
 We build **authoring.js** with **puke** 
-The puke project sits at : [https://github.com/webitup/puke](github.com/webitup/puke). 
+Puke infos can be found at : [https://github.com/webitup/puke](github.com/webitup/puke). 
 Thanks Emmanuel, thanks Olivier.
 
-The project specific build & deploy parameters sit in two files at root :
+The project specific build & deploy parameters are in the two following files at root :
 * **pukefile.json** (common project specific build & deploy instructions) 
 * **config.yaml** (user specific environment parameters)
 
