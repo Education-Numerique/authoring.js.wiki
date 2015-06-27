@@ -8,3 +8,5 @@
 * some back office admin tools (gradually migrating to a dedicated environment).
 
 This wiki holds various random comments and thoughts written along the development process of the E&N web application.
+
+If you want to join the project : <contact@education-et-numerique.org>
