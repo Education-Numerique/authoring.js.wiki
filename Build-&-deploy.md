@@ -1,4 +1,4 @@
-We build **authoring.js** with **puke** 
+We build **authoring.js** with **puke**.
 Puke infos can be found at : [https://github.com/webitup/puke](github.com/webitup/puke). 
 Thanks Emmanuel, thanks Olivier.
 
