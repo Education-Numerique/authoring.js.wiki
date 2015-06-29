@@ -32,6 +32,19 @@ Unzip and look for *activity.json* file in the *activity* folder.
 If you are familiar with the JavaScript Console of your browser you can easily access to all of the elements of your activities, and edit them at will with some hacker mind.
 
 ###OK I get a JSON source. And now what ?###
-I suppose that you know enough Javascript to be quite comfortable with JSON files. You will find the activity model from the authoring point of view in the file 
+I suppose that you know enough Javascript to be quite comfortable with JSON files. You will find the activity model from the authoring point of view in the file:
 
+<https://github.com/Education-Numerique/authoring.js/blob/master/src/lxxl/model/model.js>
+
+and from the python API in the file:
+
+<https://github.com/Education-Numerique/api/blob/master/lxxl/model/activities.py>
+
+You should also check the file:
+
+<https://github.com/Education-Numerique/authoring.js/blob/master/src/lxxl/data.js>
+
+where a number of values for suck keys as matter, level, page flavor, ... are defined.
+
+With this alone, you can begin to customize the aspect of your activities. It's only a starting point, and if youy wish to join us to develop new templates/functionalities, do not hesitate to call.
   
