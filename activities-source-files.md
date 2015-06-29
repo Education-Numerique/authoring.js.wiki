@@ -6,7 +6,7 @@ Please always remember that when you joined the project (logging in as an author
 
 Using the following indications, you may very well find yourself in a situation where you could clone someone else's work with the will to make it part of your own. Please keep in mind what you have agreed on when you joined. 
 
-If you are unsure, read again the licence : <https://creativecommons.org/licenses/by-nc-sa/3.0/> 
+If you are unsure, read again the licence : <https://creativecommons.org/licenses/by-nc-sa/3.0/ target=_blank > 
 
 or contact us <mailto://contact@education-et-numerique.org> 
 
@@ -18,9 +18,9 @@ There are different ways to explore E&N's activities internal formats.
 ###Playing with API###
 If you open an activity in your browser and follow what happens with your developper's tools, you will see a number of calls made on *api.education-et-numerique.fr*. They pull directly from the mongo database, some require digest auth and others are public, some give blobs (pictures, pdfs, ...) and some give json files.
 
-<https://api.education-et-numerique.fr/1.0/activities/53b46a3b3361eb3a376ebfbf/ target="_blank">
+<https://api.education-et-numerique.fr/1.0/activities/510eaff63361eb667e4c26f7/public/>
 
-<https://api.education-et-numerique.fr/1.0/blob/514eb6e73361eb5bc69119b0/published target="_blank">
+<https://api.education-et-numerique.fr/1.0/blob/514eb6e73361eb5bc69119b0/published>
 
 Some other verbs exists and may requite auth. Namely all writing operations.
 
