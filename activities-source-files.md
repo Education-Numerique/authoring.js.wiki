@@ -6,7 +6,7 @@ Please always remember that when you joined the project (logging in as an author
 
 Using the following indications, you may very well find yourself in a situation where you could clone someone else's work with the will to make it part of your own. Please keep in mind what you have agreed on when you joined. 
 
-If you are unsure, read again the licence : <https://creativecommons.org/licenses/by-nc-sa/3.0/ target=_blank > 
+If you are unsure, read again the licence : <https://creativecommons.org/licenses/by-nc-sa/3.0/> 
 
 or contact us <mailto://contact@education-et-numerique.org> 
 
