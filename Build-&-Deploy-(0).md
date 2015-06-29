@@ -1,5 +1,6 @@
 One might want to build **authoring.js** and/or **api** in a variety of contexts :
 * In a development context. 
+
 > At E&N, for dev, we use Mac OSX/Apache2 platforms. 
 
 > * We pull the sources from GIT on the local machines in a source directory. 
