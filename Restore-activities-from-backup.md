@@ -1,6 +1,7 @@
-Shit happens ....
+##Shit happens ....##
 
-Suppose you have some backup scheme and want to dig some older version in Mongo. Education & Numérique keeps some backups of the database, just in case.
+Suppose you have some backup scheme and want to dig some older version in Mongo.
+
 
 `sudo su`
 
