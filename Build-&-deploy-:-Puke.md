@@ -1,5 +1,9 @@
-We build **authoring.js** with **puke**.
-Puke infos can be found at : [https://github.com/webitup/puke](github.com/webitup/puke). 
+##We build **authoring.js** with **puke**##
+
+Puke infos can be found at : [https://github.com/webitup/puke](github.com/webitup/puke).
+
+And the install package is just as simple as : 'pip install --upgrade puke'
+
 Thanks Emmanuel, thanks Olivier.
 
 The project specific build & deploy parameters are in the two following files at root :
