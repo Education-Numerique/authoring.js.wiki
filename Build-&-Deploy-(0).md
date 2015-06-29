@@ -1,5 +1,6 @@
 One might want to build **authoring.js** and/or **api** in a variety of contexts :
-* In a development context. At E&N, we use Mac OSX/Apache2 platforms. 
+* In a development context. 
+> At E&N, for dev, we use Mac OSX/Apache2 platforms. 
 
 > * We pull the sources from GIT on the local machines in a source directory. 
 
@@ -7,9 +8,9 @@ One might want to build **authoring.js** and/or **api** in a variety of contexts
 
 > * and finally, we build with Puke.
 
-The project can then be run locally. 
+> The project can then be run locally. 
 
-The configuration of the local server can be tricky and will require an internet connexion to pull data from the Mongo API or to pull such dependencies as airstrip, spitfire or jsboot from the production server. For example, (see config-JB-darwin in **config.yaml**) on my dev machine , I run LEA (my local dev version of authoring.js) from '//dev.app.sn.ackitup.net/' which is declared in 'hosts' and 'sites-enabled' to point at '/Users/JB/sites/lxxl'.
+> The configuration of the local server can be a bit tricky and will probably require an internet connexion to pull data from the Mongo API or to pull such dependencies as airstrip, spitfire or jsboot from the production server. For example, see config-JB-darwin in **config.yaml**. On my dev machine , I run LEA (my local dev version of authoring.js) from '//dev.app.sn.ackitup.net/' which is declared in 'hosts' and 'sites-enabled' to point at '/Users/JB/sites/lxxl'.
 
 * On the production server. Today, E&N runs on an OVH hosted dedicated server (Ubuntu / NGinx / Python / VirtualEnv - uWSGI / MongoDB). Here again, we have a folder with the GIT sources and we build the web folder with Puke. This folder is reachable with 
 
