@@ -9,7 +9,7 @@ One might want to build **authoring.js** and/or **api** in a variety of contexts
 
 The project can then be run locally. 
 
-The configuration of the local server can be a bit tricky (hosts, sites-enabled, ...) and will probably require an internet connexion, for example to pull data from the Mongo API or to pull such dependencies as airstrip, spitfire or jsboot from the production server. (see **config.yaml**)
+The configuration of the local server can be tricky (hosts, sites-enabled, ...) and will probably require an internet connexion, for example to pull data from the Mongo API or to pull such dependencies as airstrip, spitfire or jsboot from the production server. (see **config.yaml**)
 
 * On the production server. Today, E&N runs on an OVH hosted dedicated server (Ubuntu / NGinx / Python / VirtualEnv - uWSGI / MongoDB). Here again, we have a folder with the GIT sources and we build the web folder with Puke. This folder is reachable with 
 
