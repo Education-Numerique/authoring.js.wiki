@@ -2,7 +2,7 @@
 
 Puke infos can be found at : [https://github.com/webitup/puke](github.com/webitup/puke).
 
-And the install package is just as simple as : 'pip install --upgrade puke'
+And the install package is just as simple as : > pip install --upgrade puke
 
 Thanks Emmanuel, thanks Olivier.
 
@@ -415,6 +415,6 @@ _It is quite important to understand how and where the following tasks operate. 
        61 files updated
     [Finished]
 
-\>** "Build success"** (audio, if MacOS)
+> ** "Build success !!! "** (audio, if MacOS)
 
 If build fails, check the errors, be sure that the directories are writable and go back to work on your code. Building from GitHub sources should not fail. We try to push only good builds .... 
