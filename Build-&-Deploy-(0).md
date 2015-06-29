@@ -17,7 +17,8 @@ One might want to build **authoring.js** and/or **api** in a variety of contexts
 
 * On the production server. Today, E&N runs on an OVH hosted dedicated server (Ubuntu / NGinx / Python / VirtualEnv - uWSGI / MongoDB). Here again, we have a folder with the GIT sources and we build the web folder with Puke. This folder is reachable with 
 
-We also run an evaluation server next to the production server. We consider a good practice to never modify the sources on the production/evaluation servers so that they constantly reflect a specific GIT commit. No pending commit, no stash on the prod/eval servers !). Eval is usually synchronized with Master/Head and Prod can be a couple of commmits beyond.
+We also run an evaluation server next to the production server. We consider a good practice to never modify the sources on the production/evaluation servers so that they constantly reflect a specific GIT commit. No pending commit, no stash on the prod or on the eval servers !. Eval is usually synchronized with Master/Head and Prod can be a couple of commmits beyond.
+
 The Eval server can be reached with  <https://dev.education-et-numerique.fr>
 
 
@@ -144,7 +145,7 @@ I use the following command to reload Nginx (version 1.5.9) only if a config tes
 /etc/init.d/nginx configtest && sudo /etc/init.d/nginx reload 
 If you need to do this often, you may want to use an alias. I use the following:
 alias n='/etc/init.d/nginx configtest && sudo /etc/init.d/nginx reload' 
-The trick here is done by the "&&" which only executes the second command if the first was successful. You can see here a more detailed explanation of the use of the "&&" operator.
+The trick here is done by the "&&" which only executes the second command if the first was successful.
 You can use "restart" instead of "reload" if you really want to restart the server.
  
 authoring.js
@@ -159,7 +160,7 @@ Cette partie du projet est construite sur jsboot, un framework de WebItUp. (http
 
 Il n'est pas nécessaire d'avoir une connaissance détaillée de jsboot pour gérer authoring.js.
 
-Note : dans la configuration du  builder (Puke / config.yaml) présente sur GitHub, les dépendances sont servies par le serveur de production (ou par le serveur de développement).
+Note : dans la configuration du builder (Puke / config.yaml) présente sur GitHub, les dépendances sont servies par le serveur de production (ou par le serveur de développement).
   links:
     airstrip:
       version: '1.0'
