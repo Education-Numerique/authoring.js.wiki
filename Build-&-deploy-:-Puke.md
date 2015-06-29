@@ -2,7 +2,8 @@
 
 Puke infos can be found at : [https://github.com/webitup/puke](github.com/webitup/puke).
 
-And the install package is just as simple as : > pip install --upgrade puke
+And the install package is just as simple as : 
+    > pip install --upgrade puke
 
 Thanks Emmanuel, thanks Olivier.
 
