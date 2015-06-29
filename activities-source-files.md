@@ -27,3 +27,8 @@ Some other verbs exists and may requite auth. Namely all writing operations.
 ###The SCORM approach###
 Write an activity, publish it and export it as a SCORM package or ask another author to send you the SCORM package of one of his activities that you like.
 Unzip and look for *activity.json* file in the *activity* folder.
+
+###The console approach###
+If you are familiar with the JavaScript Console of your browser you can easily access to all of the elements of your activities, and edit them at will with some hacker mind.
+
+  
