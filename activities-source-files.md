@@ -15,7 +15,7 @@ As a rule of the thumb: **do not use someone else's creations in a way you would
 ##Looking inside an E&N activity##
 There are different ways to explore E&N's activities internal formats.
 
-###Playing with API###
+###The API approach###
 If you open an activity in your browser and follow what happens with your developper's tools, you will see a number of calls made on *api.education-et-numerique.fr*. They pull directly from the mongo database, some require digest auth and others are public, some give blobs (pictures, pdfs, ...) and some give json files.
 
 <https://api.education-et-numerique.fr/1.0/activities/510eaff63361eb667e4c26f7/public/>
@@ -30,5 +30,8 @@ Unzip and look for *activity.json* file in the *activity* folder.
 
 ###The console approach###
 If you are familiar with the JavaScript Console of your browser you can easily access to all of the elements of your activities, and edit them at will with some hacker mind.
+
+###OK I get a JSON source. And now what ?###
+I suppose that you know enough Javascript to be quite comfortable with JSON files. You will find the activity model from the authoring point of view in the file 
 
   
