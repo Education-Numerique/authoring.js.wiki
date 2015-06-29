@@ -1,6 +1,6 @@
 ##Shit happens ....##
 
-Suppose you have some backup scheme and want to dig some older version in Mongo.
+Suppose you have some backup scheme on your activities server and want to dig some older version of an activity from a Mongo backup. The following is the backbone of one of our admin tools:
 
 
 `sudo su`
