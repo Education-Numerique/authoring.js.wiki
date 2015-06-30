@@ -1,6 +1,6 @@
 ##Shit happens ....##
 
-Suppose you have some backup scheme on your activities server and want to dig some older version of an activity from a Mongo backup. The following is the backbone of one of our admin tools:
+Suppose you have some cron backup scheme on your activities server and want to dig some older version of an activity from a Mongo backup. The following is the backbone of one of our admin tools (adminbackup):
 
 
 `sudo su`
@@ -13,4 +13,5 @@ Suppose you have some backup scheme on your activities server and want to dig so
 
 `exec bsondump activities.bson > activities.json`
 
-`grep "N\ Petit.*aster" activities.json > toto.json`
+`grep "53fdb36a3361eb3a376f04ca" activities.json`
+
