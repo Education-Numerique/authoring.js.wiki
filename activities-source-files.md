@@ -44,7 +44,7 @@ You should also check the file:
 
 <https://github.com/Education-Numerique/authoring.js/blob/master/src/lxxl/data.js>
 
-where a number of values for suck keys as matter, level, page flavor, ... are defined.
+where a number of values for such keys as matter, level, page flavor, ... are defined.
 
 With this alone, you can begin to customize the aspect of your activities. It's only a starting point, and if youy wish to join us to develop new templates/functionalities, do not hesitate to call.
   
