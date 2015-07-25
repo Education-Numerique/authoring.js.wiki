@@ -4,7 +4,7 @@ The following opens a number of doors which will allow you to fiddle around with
 
 Please always remember that when you joined the project (logging in as an author or else), you, just as any other author, agreed to share your work under the Creative Commons BY-NC-SA licence.
 
-Using the following indications, you will find yourself in situations where you could clone someone else's work. If you wish to make it part of your own, please keep in mind what you have agreed upon when you joined. <br />If you are unsure, read again the licence:<br /><https://creativecommons.org/licenses/by-nc-sa/3.0/><br />or contact us <mailto://contact@education-et-numerique.org> 
+Using the following indications, you will find yourself in situations where you could clone someone else's work. If you wish to make it part of your own, please keep in mind what you have agreed upon when you joined. <br />If you are unsure, read again the licence:<br /><https://creativecommons.org/licenses/by-nc-sa/3.0/><br />or contact us: <mailto://contact@education-et-numerique.org> 
 
 A rule of the thumb: **do not use someone else's creations in a way you would not approve if it were your's**
 
