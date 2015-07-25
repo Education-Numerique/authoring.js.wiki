@@ -22,7 +22,7 @@ If you open an activity in your browser and follow what happens with your develo
 
 <https://api.education-et-numerique.fr/1.0/blob/514eb6e73361eb5bc69119b0/published>
 
-Some other verbs exists and may requite auth. Namely all writing operations.
+Some other verbs exists and may requite auth. Namely writing operations. You will discover in the source code, server side at : 
 
 ###The SCORM approach###
 Write an activity, publish it and export it as a SCORM package or ask another author to send you the SCORM package of one of his activities that you like.
@@ -40,11 +40,12 @@ and from the python web service at:
 
 <https://github.com/Education-Numerique/api/blob/master/lxxl/model/activities.py>
 
-You should also check the file:
-
 <https://github.com/Education-Numerique/authoring.js/blob/master/src/lxxl/data.js>
 
 where a number of values for such keys as matter, level, page flavor, ... are defined.
+
+For more api calls, you can check the footer of file: 
+<https://github.com/Education-Numerique/authoring.js/blob/master/src/lxxl/service/activities.js>
 
 With this alone, you can begin to customize the aspect of your activities. It's only a starting point, and if youy wish to join us to develop new templates/functionalities, do not hesitate to call.
   
