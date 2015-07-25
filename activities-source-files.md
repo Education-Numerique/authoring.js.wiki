@@ -4,13 +4,9 @@ The following opens a number of doors which will allow you to fiddle around with
 
 Please always remember that when you joined the project (logging in as an author or else), you, just as any other author, agreed to share your work under the Creative Commons BY-NC-SA licence.
 
-Using the following indications, you may very well find yourself in a situation where you could clone someone else's work with the will to make it part of your own. Please keep in mind what you have agreed on when you joined. 
+Using the following indications, you will find yourself in situations where you could clone someone else's work. If you wish to make it part of your own, please keep in mind what you have agreed upon when you joined. <br />If you are unsure, read again the licence: <https://creativecommons.org/licenses/by-nc-sa/3.0/><br />or contact us <mailto://contact@education-et-numerique.org> 
 
-If you are unsure, read again the licence : <https://creativecommons.org/licenses/by-nc-sa/3.0/> 
-
-or contact us <mailto://contact@education-et-numerique.org> 
-
-As a rule of the thumb: **do not use someone else's creations in a way you would not approve if it were your's**
+A rule of the thumb: **do not use someone else's creations in a way you would not approve if it were your's**
 
 ##Looking inside an E&N activity##
 There are different ways to explore E&N's activities internal formats.
