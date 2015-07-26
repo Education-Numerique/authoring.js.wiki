@@ -1,7 +1,5 @@
-**Sharable Content Object Reference Model**
+**Sharable Content Object Reference Model**<br />
 Old story !!! Lots of writings about it. Great ideas; not so many working implementations.
-
-A good knowledge of the Scorm standard is required to play with the following words. Rustici remains one of the main references: <www.scorm.com>
 
 ##The stand-alone zip package##
 A .zip with html, css, js, xml and media files. The content, entry point, logical and physical structure of the package are described in the manifest: imsmanifest.xml.<br />
