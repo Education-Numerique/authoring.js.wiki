@@ -5,9 +5,11 @@ Old story !!! Lots of writings about it. Great ideas; not so many working implem
 A .zip with html, css, js, xml and media files. The content, entry point, logical and physical structure of the package are described in the manifest: imsmanifest.xml.<br />
 Please be aware of the SCORM's general "stand alone" limitations and drawbacks:
 
-1. any external link will still require an internet connection<br />Obvious, but still worth some thinking: As far as E&N is concerned, it should be reminded that the authors often embed such media as YouTube online videos, SoundCloud streamed audio, ... and that most of the E&N activities media are pulled from E&N's web service. Therefore, the SCORM "stand-alone" may very well miss some contents if not designed carefully.<br />If you wish to dig this a bit further, you may be interested by E&N EduPi project, conduced with the Fondation Orange.
+1. **any external link will still require an internet connection**<br />
+Obvious, but still worth some thinking: As far as E&N is concerned, it should be reminded that the authors often embed such media as YouTube online videos, SoundCloud streamed audio, ... and that most of the E&N activities media are pulled from E&N's web service. Therefore, the SCORM "stand-alone" may very well miss some contents if not designed carefully.<br />If you wish to dig this a bit further, you may be interested by E&N EduPi project, conduced with the Fondation Orange.
 
-2. no more updates !<br />This also is obvious but ... Once you make a stand-alone package, the link with it's source is broken and there will be no magic to update this copy made at a specific date.
+2. **no more updates !**<br />
+Also obvious but ... Once you make a stand-alone package, the link with it's source is broken and there will be no magic to update this copy made at a specific date.
 
 ##The SCORM API##
 If played in an a SCORM compatible LMS (Learning Management System), a SCORM compliant activity can exchange info with the LMS. This second aspect of SCORM packages is, from our point of view, it's most interesting concept. However, here again, even though the SCORM API specifications are rather well thought, careful design is needed for best results in the LMS/activities interactions. Experience shows that the dialog between the package and the LMS might be somewhat disappointing if they are not conceived together. Its is worth reading what the Moodle team says on this chapter: <https://docs.moodle.org/29/en/SCORM_module>. Needless to say that they will not spend thousands of hours of dev to be TinCan compliant ...
